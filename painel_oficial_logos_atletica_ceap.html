@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', system-ui, sans-serif; background: #05050a; color: #fff; padding: 28px 20px; }
+
+.header { text-align: center; margin-bottom: 32px; }
+.header-eyebrow { font-size: 10px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #444; margin-bottom: 10px; }
+.header h1 { font-size: 26px; font-weight: 900; letter-spacing: 0.05em; margin-bottom: 6px; }
+.header-sub { font-size: 13px; color: #555; }
+
+/* CEAP central */
+.ceap-row { display: flex; justify-content: center; margin-bottom: 32px; }
+.ceap-wrap { text-align: center; }
+.ceap-img-frame { width: 160px; height: 160px; border-radius: 16px; overflow: hidden; border: 2px solid #7F77DD55; margin: 0 auto 10px; position: relative; }
+.ceap-img-frame img { width: 100%; height: 100%; object-fit: cover; }
+.ceap-glow { position: absolute; inset: 0; border-radius: 14px; box-shadow: inset 0 0 20px #7F77DD33; pointer-events: none; }
+.ceap-label { font-size: 10px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #7F77DD; margin-bottom: 2px; }
+.ceap-name { font-size: 15px; font-weight: 800; color: #fff; }
+.ceap-animal { font-size: 11px; color: #555; font-style: italic; }
+
+/* Section */
+.section { margin-bottom: 28px; }
+.section-header { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.section-line { flex: 1; height: 1px; }
+.section-label { font-size: 10px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; white-space: nowrap; }
+
+/* Grid */
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.grid-1 { display: grid; grid-template-columns: 1fr; max-width: 260px; margin: 0 auto; }
+
+/* Logo card */
+.logo-card { background: #0d0d14; border-radius: 14px; overflow: hidden; border: 1px solid #ffffff08; transition: transform 0.2s; cursor: default; }
+.logo-card:hover { transform: translateY(-3px); }
+.logo-img { width: 100%; aspect-ratio: 1; overflow: hidden; }
+.logo-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.logo-info { padding: 10px 12px 12px; }
+.turma-tag { font-size: 9px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 2px; }
+.mascote-name { font-size: 14px; font-weight: 800; color: #fff; margin-bottom: 1px; }
+.mascote-sci { font-size: 10px; color: #444; font-style: italic; }
+.copa-ref { font-size: 10px; margin-top: 5px; padding: 3px 8px; border-radius: 20px; display: inline-block; font-weight: 600; }
+
+.divider-center { width: 60px; height: 2px; background: #7F77DD33; margin: 0 auto 28px; border-radius: 2px; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-eyebrow">Identidade Visual Oficial</div>
+  <h1>🏆 ATLÉTICA CEAP</h1>
+  <div class="header-sub">10 logos · 9 turmas · inspirados nas Copas do Mundo</div>
+</div>
+
+<!-- CEAP CENTRAL -->
+<div class="ceap-row">
+  <div class="ceap-wrap">
+    <div class="ceap-img-frame">
+      <img src="/mnt/user-data/uploads/Atlética_geral_CEAP.png" alt="Onça CEAP">
+      <div class="ceap-glow"></div>
+    </div>
+    <div class="ceap-label">Símbolo Central</div>
+    <div class="ceap-name">ONÇA-PINTADA</div>
+    <div class="ceap-animal">Panthera onca · Copa 2026</div>
+  </div>
+</div>
+
+<div class="divider-center"></div>
+
+<!-- ROBÓTICA BÁSICA -->
+<div class="section">
+  <div class="section-header">
+    <div class="section-line" style="background: linear-gradient(to right, transparent, #1D9E7555);"></div>
+    <div class="section-label" style="color:#5DCAA5;">🤖 Robótica Básica</div>
+    <div class="section-line" style="background: linear-gradient(to left, transparent, #1D9E7555);"></div>
+  </div>
+  <div class="grid-2">
+    <div class="logo-card" style="border-color:#1D9E7522;">
+      <div class="logo-img"><img src="/mnt/user-data/uploads/Robótica_Básica___Turma_A.png" alt="Lobo"></div>
+      <div class="logo-info">
+        <div class="turma-tag" style="color:#5DCAA5;">Turma A</div>
+        <div class="mascote-name">LOBO</div>
+        <div class="mascote-sci">Canis lupus</div>
+        <div class="copa-ref" style="background:#0e2218; color:#5DCAA5;">Zabivaka · 2018 · Rússia</div>
+      </div>
+    </div>
+    <div class="logo-card" style="border-color:#0A5C3022;">
+      <div class="logo-img"><img src="/mnt/user-data/uploads/Robótica_Básica___Turma_B.png" alt="Cachorro"></div>
+      <div class="logo-info">
+        <div class="turma-tag" style="color:#3DA876;">Turma B</div>
+        <div class="mascote-name">CACHORRO</div>
+        <div class="mascote-sci">Canis lupus familiaris</div>
+        <div class="copa-ref" style="background:#0a1f14; color:#3DA876;">Striker · 1994 · EUA</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- AUTOMAÇÃO -->
+<div class="section">
+  <div class="section-header">
+    <div class="section-line" style="background: linear-gradient(to right, transparent, #378ADD55);"></div>
+    <div class="section-label" style="color:#378ADD;">⚙️ Robótica e Automação</div>
+    <div class="section-line" style="background: linear-gradient(to left, transparent, #378ADD55);"></div>
+  </div>
+  <div class="grid-2">
+    <div class="logo-card" style="border-color:#378ADD22;">
+      <div class="logo-img"><img src="/mnt/user-data/uploads/Automação___Turma_A.png" alt="Leopardo"></div>
+      <div class="logo-info">
+        <div class="turma-tag" style="color:#378ADD;">Turma A</div>
+        <div class="mascote-name">LEOPARDO</div>
+        <div class="mascote-sci">Panthera pardus</div>
+        <div class="copa-ref" style="background:#0f2540; color:#378ADD;">Zakumi · 2010 · África do Sul</div>
+      </div>
+    </div>
+    <div class="logo-card" style="border-color:#0C447C22;">
+      <div class="logo-img"><img src="/mnt/user-data/uploads/Automação___Turma_B.png" alt="Galo"></div>
+      <div class="logo-info">
+        <div class="turma-tag" style="color:#5B8FCC;">Turma B</div>
+        <div class="mascote-name">GALO</div>
+        <div class="mascote-sci">Gallus gallus domesticus</div>
+        <div class="copa-ref" style="background:#0c1f38; color:#5B8FCC;">Footix · 1998 · França</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- INFORMÁTICA BÁSICA -->
+<div class="section">
+  <div class="section-header">
+    <div class="section-line" style="background: linear-gradient(to right, transparent, #F0B42955);"></div>
+    <div class="section-label" style="color:#F0B429;">💻 Informática Básica</div>
+    <div class="section-line" style="background: linear-gradient(to left, transparent, #F0B42955);"></div>
+  </div>
+  <div class="grid-2">
+    <div class="logo-card" style="border-color:#F0B42922;">
+      <div class="logo-img"><img src="/mnt/user-data/uploads/Informática_Básica___Turma_A.png" alt="Leão"></div>
+      <div class="logo-info">
+        <div class="turma-tag" style="color:#F0B429;">Turma A</div>
+        <div class="mascote-name">LEÃO</div>
+        <div class="mascote-sci">Panthera leo</div>
+        <div class="copa-ref" style="background:#2a1f00; color:#F0B429;">Goleo VI · 2006 · Alemanha</div>
+      </div>
+    </div>
+    <div class="logo-card" style="border-color:#E0525222;">
+      <div class="logo-img"><img src="/mnt/user-data/uploads/Informática_Básica___Turma_B.png" alt="Lince"></div>
+      <div class="logo-info">
+        <div class="turma-tag" style="color:#E05252;">Turma B</div>
+        <div class="mascote-name">LINCE</div>
+        <div class="mascote-sci">Lynx lynx</div>
+        <div class="copa-ref" style="background:#200a0a; color:#E05252;">Willie · 1966 · Inglaterra</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- INFORMÁTICA APLICADA -->
+<div class="section">
+  <div class="section-header">
+    <div class="section-line" style="background: linear-gradient(to right, transparent, #A78BFA55);"></div>
+    <div class="section-label" style="color:#A78BFA;">🧠 Informática Aplicada</div>
+    <div class="section-line" style="background: linear-gradient(to left, transparent, #A78BFA55);"></div>
+  </div>
+  <div class="grid-2">
+    <div class="logo-card" style="border-color:#A78BFA22;">
+      <div class="logo-img"><img src="/mnt/user-data/uploads/Informática_Aplicada___Turma_A.png" alt="Águia"></div>
+      <div class="logo-info">
+        <div class="turma-tag" style="color:#A78BFA;">Turma A</div>
+        <div class="mascote-name">ÁGUIA</div>
+        <div class="mascote-sci">Haliaeetus leucocephalus</div>
+        <div class="copa-ref" style="background:#1e0f2e; color:#A78BFA;">Clutch · 2026 · EUA</div>
+      </div>
+    </div>
+    <div class="logo-card" style="border-color:#D4537E22;">
+      <div class="logo-img"><img src="/mnt/user-data/uploads/Informática_Aplicada___Turma_B.png" alt="Harpia"></div>
+      <div class="logo-info">
+        <div class="turma-tag" style="color:#D4537E;">Turma B</div>
+        <div class="mascote-name">HARPIA</div>
+        <div class="mascote-sci">Harpia harpyja</div>
+        <div class="copa-ref" style="background:#160826; color:#D4537E;">Gavião-Real · América</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ADMINISTRAÇÃO -->
+<div class="section">
+  <div class="section-header">
+    <div class="section-line" style="background: linear-gradient(to right, transparent, #F59E0B55);"></div>
+    <div class="section-label" style="color:#F59E0B;">📊 Tecnologia na Administração</div>
+    <div class="section-line" style="background: linear-gradient(to left, transparent, #F59E0B55);"></div>
+  </div>
+  <div class="grid-1">
+    <div class="logo-card" style="border-color:#F59E0B22;">
+      <div class="logo-img"><img src="/mnt/user-data/uploads/Administração___Turma_Única.png" alt="Tatu-bola"></div>
+      <div class="logo-info">
+        <div class="turma-tag" style="color:#F59E0B;">Turma Única</div>
+        <div class="mascote-name">TATU-BOLA</div>
+        <div class="mascote-sci">Dasypus novemcinctus</div>
+        <div class="copa-ref" style="background:#1f1200; color:#F59E0B;">Fuleco · 2014 · Brasil</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="text-align:center; padding: 20px 0 8px; border-top: 1px solid #111;">
+  <div style="font-size:11px; color:#333; letter-spacing:0.1em; text-transform:uppercase;">Atlética CEAP · Sistema Visual Completo · 2025</div>
+</div>
+
+</body>
+</html>
